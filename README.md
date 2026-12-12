@@ -1,3 +1,4 @@
+
 <p align="center">
   <img
     width="100%"
@@ -8,7 +9,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=750&lines=Systems+Analysis+and+Development+Student;IT+Infrastructure+Intern;Future+Cloud+%26+DevOps+Engineer;Building+projects+one+commit+at+a+time."
+    src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=750&lines=IT+Infrastructure;Software+Development;Exploring+DevOps+%26+Cloud;Learning+by+building."
     alt="Typing Animation"
   />
 </p>
@@ -17,24 +18,52 @@
 
 # 👋 About Me
 
-Hi! I'm **Kamilly**, a Systems Analysis and Development student from Brazil 🇧🇷.
+Hi! I'm **Kamilly**, a technology enthusiast from Salvador, Brazil 🇧🇷.
 
-I'm currently working as an **IT Infrastructure Intern**, where I discovered my interest in infrastructure, automation and cloud technologies.
+I have a technical background in Information Technology and have completed my coursework in Systems Analysis and Development.
 
-Right now, I'm strengthening my programming fundamentals through **Front-end development** while building the skills that will support my journey toward **Cloud Computing**, **DevOps**, and **Software Engineering**.
+My professional experience in **IT Infrastructure** includes systems administration, networking, virtualization, access management and service monitoring.
 
-I enjoy learning by creating practical projects and documenting my progress one repository at a time.
+I also enjoy **Software Development**, especially building web applications and exploring how technology works beyond the code.
+
+I'm interested in understanding the entire application lifecycle, from development to deployment and maintenance, while expanding my knowledge of automation, DevOps and Cloud Computing.
+
+I enjoy learning by building practical projects, exploring new tools and turning ideas into solutions.
+
+---
+
+# 🛠️ Technical Skills
+
+### 🖥️ Infrastructure & Operating Systems
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+
+### 💻 Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### ⚙️ Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ---
 
 # 🎯 Career Interests
 
-- ☁️ Cloud Computing
+- 🖥️ IT Infrastructure
+- 💻 Software Development
 - ⚙️ DevOps
-- 🚀 Infrastructure
+- ☁️ Cloud Computing
 - 🤖 Automation
-- 💻 Software Engineering
-- 👩‍💻 Software Development
 
 ---
 
