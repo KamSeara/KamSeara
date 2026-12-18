@@ -10,19 +10,17 @@
 
 ## ![A little about me](assets/sections/about.svg)
 
-Hi! I'm **Kamilly**, a technology enthusiast from Salvador, Brazil.
+Hi! I'm **Kamilly**, a technology enthusiast from Bahia, Brazil.
 
-I have a technical background in Information Technology and have completed my coursework in Systems Analysis and Development, currently awaiting graduation.
+I have a technical background in Information Technology and have completed my coursework in Systems Analysis and Development.
 
 My practical experience includes IT infrastructure, technical support, networking, access management and virtualization, as well as contributing to web application development. I enjoy building useful applications and understanding how they work beyond the code.
-
-I'm interested in the full software lifecycle, from development and testing to automation, deployment and maintenance.
 
 ## ![My technical toolbox](assets/sections/toolbox.svg)
 
 ### Software Development
 
-![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![JavaScript](assets/badges/javascript.svg) ![React](assets/badges/react.svg) ![Next.js](assets/badges/next-js.svg) ![Java](assets/badges/java.svg) ![C#](assets/badges/csharp.svg) ![.NET](assets/badges/dotnet.svg) ![REST APIs](assets/badges/rest-apis.svg) ![Entity Framework Core](assets/badges/entity-framework-core.svg)
+![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![JavaScript](assets/badges/javascript.svg) ![React](assets/badges/react.svg) ![Next.js](assets/badges/next-js.svg) ![C#](assets/badges/csharp.svg) ![.NET](assets/badges/dotnet.svg) ![REST APIs](assets/badges/rest-apis.svg) ![Entity Framework Core](assets/badges/entity-framework-core.svg)
 
 ### Databases
 
@@ -76,7 +74,6 @@ I'm expanding my knowledge through practical projects and exploring better ways 
 - IT Infrastructure
 - DevOps
 - Cloud Computing
-- Automation
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Learning by building — KamSeara">
