@@ -108,7 +108,3 @@ That's one of the reasons I've become interested in DevOps and Cloud Computing. 
 <p align="center">
   <img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KamSeara&amp;theme=nord_dark&amp;bg_color=101D33&amp;border_color=36577C&amp;title_color=F9E7A3&amp;text_color=A8C8EB&amp;chart_color=A8C8EB" alt="Contribution overview">
 </p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Learning by building — KamSeara">
-</p>
