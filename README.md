@@ -9,6 +9,10 @@
   <a href="https://github.com/KamSeara"><img src="assets/badges/github-profile.svg" alt="GitHub"></a>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1500&amp;color=F9E7A3&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Turning+curiosity+into+code.;Building+things+to+understand+things.;Exploring+what+happens+behind+the+screen.;Still+unlocking+new+skills.;Side+quest%3A+learning+DevOps.;New+skills+loading..." alt="My tech journey">
+</p>
+
 ## ![A little about me](assets/sections/about.svg)
 Hello, everyone! I’m Kamilly, from Bahia, Brazil. 💙
 
@@ -90,10 +94,19 @@ That's one of the reasons I've become interested in DevOps and Cloud Computing. 
 - DevOps & Automation
 - Cloud Computing
 
-### ✦ My GitHub activity 📊
+## ![My GitHub activity](assets/sections/activity.svg)
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=KamSeara&amp;background=101D33&amp;border=36577C&amp;stroke=36577C&amp;ring=F9E7A3&amp;fire=F9E7A3&amp;currStreakNum=E9F2FC&amp;currStreakLabel=F9E7A3&amp;sideNums=E9F2FC&amp;sideLabels=A8C8EB&amp;dates=A8C8EB&amp;border_radius=9" alt="GitHub contribution streak">
+  <img width="94%" src="https://streak-stats.demolab.com?user=KamSeara&amp;background=101D33&amp;border=36577C&amp;stroke=36577C&amp;ring=F9E7A3&amp;fire=F9E7A3&amp;currStreakNum=E9F2FC&amp;currStreakLabel=F9E7A3&amp;sideNums=E9F2FC&amp;sideLabels=A8C8EB&amp;dates=A8C8EB&amp;border_radius=9" alt="GitHub Streak">
+</p>
+
+<p align="center">
+  <img width="46.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KamSeara&amp;theme=nord_dark&amp;bg_color=101D33&amp;border_color=36577C&amp;title_color=F9E7A3&amp;text_color=A8C8EB&amp;chart_color=F9E7A3" alt="Top languages">
+  <img width="46.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KamSeara&amp;theme=nord_dark&amp;bg_color=101D33&amp;border_color=36577C&amp;title_color=F9E7A3&amp;text_color=A8C8EB&amp;icon_color=F9E7A3" alt="GitHub Stats">
+</p>
+
+<p align="center">
+  <img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KamSeara&amp;theme=nord_dark&amp;bg_color=101D33&amp;border_color=36577C&amp;title_color=F9E7A3&amp;text_color=A8C8EB&amp;chart_color=A8C8EB" alt="Contribution overview">
 </p>
 
 <p align="center">
