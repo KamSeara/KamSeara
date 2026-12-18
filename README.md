@@ -1,88 +1,83 @@
-
 <p align="center">
-  <img
-    width="100%"
-    src="https://github.com/user-attachments/assets/8d67ac79-1b2b-40b8-b879-b58a158b44d3"
-    alt="Kamilly Seara Banner"
-  />
+  <img src="assets/banner.svg" width="100%" alt="Kamilly Seara — IT Infrastructure and Software Development. Learning by building.">
 </p>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=750&lines=IT+Infrastructure;Software+Development;Exploring+DevOps+%26+Cloud;Learning+by+building."
-    alt="Typing Animation"
-  />
+  <a href="https://www.linkedin.com/in/kamillysearasantos"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:kamiseara14@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
+  <a href="https://github.com/KamSeara"><img src="assets/badges/github-profile.svg" alt="GitHub profile"></a>
 </p>
 
----
+## ![A little about me](assets/sections/about.svg)
 
-# 👋 About Me
+Hi! I'm **Kamilly**, a technology enthusiast from Salvador, Brazil.
 
-Hi! I'm **Kamilly**, a technology enthusiast from Salvador, Brazil 🇧🇷.
+I have a technical background in Information Technology and have completed my coursework in Systems Analysis and Development, currently awaiting graduation.
 
-I have a technical background in Information Technology and have completed my coursework in Systems Analysis and Development.
+My practical experience includes IT infrastructure, technical support, networking, access management and virtualization, as well as contributing to web application development. I enjoy building useful applications and understanding how they work beyond the code.
 
-My professional experience in **IT Infrastructure** includes systems administration, networking, virtualization, access management and service monitoring.
+I'm interested in the full software lifecycle, from development and testing to automation, deployment and maintenance.
 
-I also enjoy **Software Development**, especially building web applications and exploring how technology works beyond the code.
+## ![My technical toolbox](assets/sections/toolbox.svg)
 
-I'm interested in understanding the entire application lifecycle, from development to deployment and maintenance, while expanding my knowledge of automation, DevOps and Cloud Computing.
+### Software Development
 
-I enjoy learning by building practical projects, exploring new tools and turning ideas into solutions.
+![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![JavaScript](assets/badges/javascript.svg) ![React](assets/badges/react.svg) ![Next.js](assets/badges/next-js.svg) ![Java](assets/badges/java.svg) ![C#](assets/badges/csharp.svg) ![.NET](assets/badges/dotnet.svg) ![REST APIs](assets/badges/rest-apis.svg) ![Entity Framework Core](assets/badges/entity-framework-core.svg)
 
----
+### Databases
 
-# 🛠️ Technical Skills
+![MySQL](assets/badges/mysql.svg) ![PostgreSQL](assets/badges/postgresql.svg)
 
-### 🖥️ Infrastructure & Operating Systems
+### Infrastructure & Operating Systems
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Linux](assets/badges/linux.svg) ![Windows](assets/badges/windows.svg) ![Windows Server](assets/badges/windows-server.svg) ![Active Directory](assets/badges/active-directory.svg) ![GPO](assets/badges/gpo.svg) ![Google Workspace](assets/badges/google-workspace.svg) ![VMware ESXi](assets/badges/vmware-esxi.svg)
 
-### 💻 Web Development
+### Networking & IT Services
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TCP/IP](assets/badges/tcp-ip.svg) ![DNS](assets/badges/dns.svg) ![DHCP](assets/badges/dhcp.svg) ![Firewall](assets/badges/firewall.svg) ![VPN](assets/badges/vpn.svg) ![WireGuard](assets/badges/wireguard.svg) ![SoftEther](assets/badges/softether.svg) ![UniFi](assets/badges/unifi.svg) ![GLPI](assets/badges/glpi.svg)
 
-### ⚙️ Tools & Technologies
+### Development Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Git](assets/badges/git.svg) ![GitHub](assets/badges/github.svg) ![VS Code](assets/badges/vs-code.svg) ![Vite](assets/badges/vite.svg)
 
----
+## ![Things I'm building](assets/sections/projects.svg)
 
-# 🎯 Career Interests
+### Arena Saúde & Lazer
 
-- 🖥️ IT Infrastructure
-- 💻 Software Development
-- ⚙️ DevOps
-- ☁️ Cloud Computing
-- 🤖 Automation
+A responsive landing page for a health and leisure business, with interactive navigation, service sections and contact options.
 
----
+**Stack:** HTML · CSS · JavaScript · Swiper · ScrollReveal
 
-# 📫 Connect With Me
+[View live website](https://kamseara.github.io/arena-saude-lazer-landing-page/) · [Source code](https://github.com/KamSeara/arena-saude-lazer-landing-page)
 
-<a href="mailto:kamiseara14@gmail.com">
-  <img
-    src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-    alt="Gmail"
-  />
-</a>
+### NovaAtyvin
 
-<a href="https://www.linkedin.com/in/kamillysearasantos">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-    alt="LinkedIn"
-  />
-</a>
+A personal full-stack web application in active development, with a focus on authentication, session management, REST APIs and an evolving codebase.
 
----
+**Stack:** C# · .NET · React · Vite · Entity Framework Core
 
-> 💙 *"Learning by building."*
+*Work in progress — repository currently private.*
+
+## ![Currently exploring](assets/sections/learning.svg)
+
+### Software Engineering & Security
+
+![Software Architecture](assets/badges/software-architecture.svg) ![Clean Code](assets/badges/clean-code.svg) ![Application Security](assets/badges/application-security.svg) ![Automated Testing](assets/badges/automated-testing.svg)
+
+### DevOps & Automation
+
+![Docker](assets/badges/docker.svg) ![CI/CD](assets/badges/ci-cd.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![PowerShell](assets/badges/powershell.svg)
+
+I'm expanding my knowledge through practical projects and exploring better ways to build, test, secure and deliver software.
+
+## ![Career interests](assets/sections/interests.svg)
+
+- Software Development
+- IT Infrastructure
+- DevOps
+- Cloud Computing
+- Automation
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Learning by building — KamSeara">
+</p>
